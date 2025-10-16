@@ -1,0 +1,26 @@
+.pin{
+    position: absolute;
+    width: 300px;
+    height: 250px;
+    background-color: aliceblue;
+    border: 2px solid green;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.pin-two{
+    position: absolute;
+    height: 200px;
+}
+
+.pin-three{
+    position: absolute;
+    height: 300px;
+}
+
+.wrapper{
+    position: absolute;
+    width: 90vw;
+    height: 90vh;
+}
